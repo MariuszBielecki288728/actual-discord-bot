@@ -2415,18 +2415,18 @@ files = [
 
 [[package]]
 name = "pyproject-api"
-version = "1.11.0"
+version = "1.14.1"
 description = "API to interact with the python pyproject.toml based projects"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["tests"]
 files = [
-    {file = "pyproject_api-1.11.0-py3-none-any.whl", hash = "sha256:860060c8832dce983b5eec6f41c4c43eb3ec06ff7332387a63acdf5ca27b68d8"},
-    {file = "pyproject_api-1.11.0.tar.gz", hash = "sha256:b8807d85a293e6c9f133e6575946fed45f1d42b22d58c780b33aa2421a799549"},
+    {file = "pyproject_api-1.14.1-py3-none-any.whl", hash = "sha256:3541f587ecea88c9569766dd470e3456049208795a74b4b32454f72b186c9d98"},
+    {file = "pyproject_api-1.14.1.tar.gz", hash = "sha256:dead4b9c575bffaa898c932c29ab9dd5ca90941d2d4afd0f5e22603ac9091d77"},
 ]
 
 [package.dependencies]
-packaging = ">=25"
+packaging = ">=26.3"
 
 [[package]]
 name = "pytesseract"
@@ -2737,14 +2737,14 @@ files = [
 
 [[package]]
 name = "tox"
-version = "4.67.21"
+version = "4.68.4"
 description = "tox is a generic virtualenv management and test command line tool"
 optional = false
 python-versions = ">=3.11"
 groups = ["tests"]
 files = [
-    {file = "tox-4.67.21-py3-none-any.whl", hash = "sha256:23d38d6fdf3e63101e990d7ab96ce7dfe2b553bd49a9f1d842c06f0e96f5ca81"},
-    {file = "tox-4.67.21.tar.gz", hash = "sha256:4ba07e0fba341e3b16740fd227282bbb7098b856eafab6ee2d20140cff4d77c0"},
+    {file = "tox-4.68.4-py3-none-any.whl", hash = "sha256:6733ebc9d69e75bae1a2b465b69ed2bc60eae2b5bd23b7e286eb536f0b00da30"},
+    {file = "tox-4.68.4.tar.gz", hash = "sha256:4a93500ed1c70217ef6e77f32bbc692d81d3ae29fa9b14945ad99d4c4139f756"},
 ]
 
 [package.dependencies]
@@ -2754,7 +2754,7 @@ filelock = ">=3.25"
 packaging = ">=26"
 platformdirs = ">=4.9.4"
 pluggy = ">=1.6"
-pyproject-api = ">=1.10"
+pyproject-api = ">=1.12"
 python-discovery = ">=1.9"
 tomli-w = ">=1.2"
 virtualenv = ">=21.1"
